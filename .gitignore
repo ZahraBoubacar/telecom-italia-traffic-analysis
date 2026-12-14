@@ -1,0 +1,19 @@
+# Environnements Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Fichiers de sauvegarde
+*.backup
+*.save
+*.bak
+
+# Configuration locale
+.env
+.streamlit/secrets.toml
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+app.py.backup*
